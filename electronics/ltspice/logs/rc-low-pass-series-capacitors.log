@@ -1,0 +1,15 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\users\andria\Desktop\Uni\Semester_3\Electronics_Lab\Week_3\Ltspicefiles\circuit 3,2.net
+Start Time: Mon Nov  2 16:13:50 2026
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 0.341 seconds.
+Total iterations: 2115
+
+Files loaded:
+C:\users\andria\Desktop\Uni\Semester_3\Electronics_Lab\Week_3\Ltspicefiles\circuit 3,2.net
+
